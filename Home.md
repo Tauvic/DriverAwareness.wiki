@@ -6,9 +6,11 @@ Car driving status
 * Driving
 * Turn left/right
 
-Sensors:
-* Acceleration G/Meter
-* Velocity OBD2/Connector
+Vehicle Sensors:
+* Acceleration G/Meter (left/right turn, break, car accelerate, lane changes)
+* Velocity OBD2/Connector (car driving speed)
+* Gear settings ()
+* GPS (optional, gps for location but also velocity)
 
 
 Camera to detect driver
@@ -18,5 +20,6 @@ Camera to detect driver
 
 # Proof of concept
 
-Simulate car driving status because we don't have OBD2 connectivity now.
+* No vehicle sensors because we don't have OBD2 connectivity now
+* Simulate car driving status 
 
