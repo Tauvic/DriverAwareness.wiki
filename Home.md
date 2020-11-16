@@ -1,17 +1,22 @@
 Welcome to the DriverAwareness wiki!
 
-
+# Design
 Car driving status
-Parked
-Driving
-Turn left/right
+* Parked
+* Driving
+* Turn left/right
 
-Acceleration G/Meter
-Velocity OBD/Connector
+Sensors:
+* Acceleration G/Meter
+* Velocity OBD2/Connector
+
 
 Camera to detect driver
-Webcam 30 fps
-Locate face
+* Webcam 30 fps
+* Locate face
 
 
+# Proof of concept
+
+Simulate car driving status because we don't have OBD2 connectivity now.
 
