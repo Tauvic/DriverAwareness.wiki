@@ -1,4 +1,3 @@
-# Design
 
 ![](https://github.com/Tauvic/DriverAwareness/blob/master/doc/DriverCoach.png)
 Car driving status
