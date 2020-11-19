@@ -12,10 +12,10 @@ Secret strategy:
 * Learning by doing
 * Copying others ideas when required
 * Finding a solid software stack
- * Quality of software/hardware
- * Well supported / documented
- * Ease of implementation
- * Will last for several years
+  * Quality of software/hardware
+  * Well supported / documented
+  * Ease of implementation
+  * Will last for several years
 
 
 
