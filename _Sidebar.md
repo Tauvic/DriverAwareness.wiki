@@ -1,4 +1,6 @@
 Contents
 
-[Design](/Design)
+* [[Home|Home]]
+* [[Design|Design]]
+
 
