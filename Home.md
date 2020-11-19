@@ -1,5 +1,3 @@
-Welcome to the DriverAwareness wiki!
-
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. My objective is to develop an affordable personal driving coach that will help the driver to improve its driving.
 
 Inspirational [Video](https://youtu.be/rNhcBHKiGik) do not take this very serious!!
