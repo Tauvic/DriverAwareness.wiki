@@ -4,6 +4,12 @@ Of all car accidents 94 percent are caused by driver error and 57 percent by dis
 
 Inspirational [Video](https://youtu.be/rNhcBHKiGik) do not take this very serious!!
 
+Table of contents:
+* [[Software stack|Software stack]]
+* [[Design|Design]]
+* [[Proof of concept|Proof of concept]]
+
+
 Secret strategy:
 * Learning by doing
 * Copying others ideas when required
@@ -13,9 +19,6 @@ Secret strategy:
  * Ease of implementation
  * Will last for several years
 
-* [[Software stack|Software stack]]
-* [[Design|Design]]
-* [[Proof of concept|Proof of concept]]
 
 
 
