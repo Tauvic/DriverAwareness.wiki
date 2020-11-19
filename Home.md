@@ -3,6 +3,8 @@ Welcome to the DriverAwareness wiki!
 [Video](https://youtu.be/rNhcBHKiGik)
 
 # Design
+
+![](https://github.com/Tauvic/DriverAwareness/blob/master/doc/DriverCoach.png)
 Car driving status
 * Parked
 * Driving
