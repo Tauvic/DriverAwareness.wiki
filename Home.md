@@ -5,9 +5,15 @@ Of all car accidents 94 percent are caused by driver error and 57 percent by dis
 Inspirational [Video](https://youtu.be/rNhcBHKiGik) do not take this very serious!!
 
 Table of contents:
+* [[Functional requirements|Functional requirements]]
+* [[Non functional requirements|Non functional requirements]]
 * [[Software stack|Software stack]]
 * [[Design|Design]]
 * [[Proof of concept|Proof of concept]]
+* [[Deployment|Deployment]]
+* [[Test|Test]]
+* [[Security|Security]]
+
 
 
 Secret strategy:
