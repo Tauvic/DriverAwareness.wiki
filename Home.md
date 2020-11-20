@@ -1,6 +1,6 @@
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. My objective is to develop an affordable personal driving coach that will help the driver to improve its driving.
 
-**``Note: This plan is started on november 2020 and still under construction``**
+**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
 Inspirational [Video](https://youtu.be/rNhcBHKiGik) do not take this very serious!!
 
