@@ -16,6 +16,3 @@ OpenSource
 OpenCV Dlib
 
 
-# Install open VINO
-
-https://docs.openvinotoolkit.org/2021.1/index.html
