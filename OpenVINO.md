@@ -30,13 +30,9 @@ Steps: Started 23-11-2020 10:04
 
 # Build and run the demo's
 
-Build and prepare [procedure](https://docs.openvinotoolkit.org/2021.1/omz_demos_README.html)
-C:\Program Files (x86)\Intel\openvino_2021\deployment_tools\open_model_zoo\demos\build_demos_msvc.bat
-
-Set environment variables: "C:\Program Files (x86)\Intel\openvino_2021.1.110\bin\setupvars.bat"
-
-Goto directory: %USERPROFILE%\Documents\Intel\OpenVINO\omz_demos_build\intel64\Release
-
-Download all models: python "%INTEL_OPENVINO_DIR%\deployment_tools\tools\model_downloader\downloader.py" -all
-
-Run
+* Build and prepare [procedure](https://docs.openvinotoolkit.org/2021.1/omz_demos_README.html)
+* C:\Program Files (x86)\Intel\openvino_2021\deployment_tools\open_model_zoo\demos\build_demos_msvc.bat
+* Set environment variables: "C:\Program Files (x86)\Intel\openvino_2021.1.110\bin\setupvars.bat"
+* Goto directory: %USERPROFILE%\Documents\Intel\OpenVINO\omz_demos_build\intel64\Release
+* Download all models: python "%INTEL_OPENVINO_DIR%\deployment_tools\tools\model_downloader\downloader.py" -all
+* Run https://www.youtube.com/watch?v=LtspLbUogZI&list=PLg-UKERBljNxdIQir1wrirZJ50yTp4eHv&index=50
