@@ -26,3 +26,23 @@ Steps: Started 23-11-2020 10:04
   * make sure you click the option to add the application to your PATH environment variable.
 * Restart the computer
 * Set Environment variables (only required when you changed installation path)
+
+
+# Run the demo's
+
+Build and prepare [procedure](https://docs.openvinotoolkit.org/2021.1/omz_demos_README.html)
+C:\Program Files (x86)\Intel\openvino_2021\deployment_tools\open_model_zoo\demos
+build_demos_msvc.bat
+
+
+PATH=<INSTALL_DIR>\deployment_tools\inference_engine\bin\intel64\Debug;<INSTALL_DIR>\opencv\bin;%PATH%
+
+INSTALL_DIR=C:\Program Files (x86)\Intel\openvino_2021.1.110
+PATH=%INSTALL_DIR%\deployment_tools\inference_engine\bin\intel64\Debug;%INSTALL_DIR%\opencv\bin;%PATH%
+
+
+"C:\Program Files (x86)\Intel\openvino_2021.1.110\bin\setupvars.bat"
+
+
+
+Run
