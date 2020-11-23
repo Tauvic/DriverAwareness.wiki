@@ -13,6 +13,7 @@ Table of contents:
   * [[Security|Security]]
 * [[Software stack|Software stack]]
 * [[Design|Design]]
+* [[Training|Training]]
 * [[Proof of concept|Proof of concept]]
 * [[Deployment|Deployment]]
 * [[Test|Test]]
@@ -25,7 +26,5 @@ Secret strategy:
   * Well supported / documented
   * Ease of implementation
   * Will last for several years
-
-
 
 
