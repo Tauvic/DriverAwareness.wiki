@@ -20,3 +20,6 @@ Steps: Started 23-11-2020 10:04
   * Install (check all options)
 * Install Microsoft Visual Studio C++, Python
   * goto [Download](https://visualstudio.microsoft.com/downloads/) and select Community version
+  * install check C++ and Python (requirers 3.63GB disk space)
+* Install CMake
+* Install Python
