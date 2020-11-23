@@ -16,3 +16,5 @@ System: Laptop, Webcam
   * Look left/right/rear mirror
   * Closed eyes (sound alarm)
 
+https://docs.openvinotoolkit.org/2021.1/omz_models_intel_driver_action_recognition_adas_0002_description_driver_action_recognition_adas_0002.html
+
