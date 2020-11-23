@@ -37,6 +37,8 @@ Steps: Started 23-11-2020 10:04
 * Download all models: python "%INTEL_OPENVINO_DIR%\deployment_tools\tools\model_downloader\downloader.py" -all
 * Run https://www.youtube.com/watch?v=LtspLbUogZI&list=PLg-UKERBljNxdIQir1wrirZJ50yTp4eHv&index=50
 
+## Gaze Estimation Demo [link](https://docs.openvinotoolkit.org/latest/omz_demos_python_demos_action_recognition_README.html)
+
 ```javascript
 gaze_estimation_demo -i 0 ^
    -m ./intel/gaze-estimation-adas-0002/FP16/gaze-estimation-adas-0002.xml ^
@@ -46,3 +48,4 @@ gaze_estimation_demo -i 0 ^
    -m_es ./public/open-closed-eye-0001/open-closed-eye.onnx
 ```
 
+## Object Detection RetinaFace Demo
