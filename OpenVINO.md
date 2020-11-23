@@ -1,4 +1,4 @@
-# Install open VINO
+# Install open VINO on Windows 10
 
 https://docs.openvinotoolkit.org/2021.1/openvino_docs_install_guides_installing_openvino_windows.html
 
@@ -37,9 +37,12 @@ Steps: Started 23-11-2020 10:04
 * Download all models: python "%INTEL_OPENVINO_DIR%\deployment_tools\tools\model_downloader\downloader.py" -all
 * Run https://www.youtube.com/watch?v=LtspLbUogZI&list=PLg-UKERBljNxdIQir1wrirZJ50yTp4eHv&index=50
 
+```javascript
 gaze_estimation_demo -i 0 ^
    -m ./intel/gaze-estimation-adas-0002/FP16/gaze-estimation-adas-0002.xml ^
    -m_fd ./intel/face-detection-adas-0001/FP16/face-detection-adas-0001.xml ^
    -m_hp ./intel/head-pose-estimation-adas-0001/FP16/head-pose-estimation-adas-0001.xml ^
    -m_lm ./intel/facial-landmarks-35-adas-0002/FP16/facial-landmarks-35-adas-0002.xml ^
    -m_es ./public/open-closed-eye-0001/open-closed-eye.onnx
+```
+
