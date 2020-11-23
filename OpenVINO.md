@@ -49,3 +49,5 @@ gaze_estimation_demo -i 0 ^
 ```
 
 ## Object Detection RetinaFace Demo
+
+## Action Recognition Python [link](https://docs.openvinotoolkit.org/latest/omz_demos_python_demos_action_recognition_README.html)
