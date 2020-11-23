@@ -8,10 +8,15 @@ System
 * Memory: 16GB
 * Disk: 237GB / 172GB Free
 
-
-
 Steps: Started 23-11-2020 10:04
 * Install the Intel® Distribution of OpenVINO™ toolkit core components
-  * Operating system: Windows
-  * Distribution: Web and Local install
-  * Installer type: Local
+  * Choose:
+    * Operating system: Windows
+    * Distribution: Web and Local install
+    * Installer type: Local
+  * Select the right distribution (we use precompiled by Microsoft for Windows)
+  * Register with Microsoft and make a note of serial number (dont worry, you get an email with the serial number)
+  * Download the software
+  * Install (check all options)
+* Install Microsoft Visual Studio C++, Python
+  * goto [Download](https://visualstudio.microsoft.com/downloads/) and select Community version
