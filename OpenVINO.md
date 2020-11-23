@@ -21,5 +21,8 @@ Steps: Started 23-11-2020 10:04
 * Install Microsoft Visual Studio C++, Python
   * goto [Download](https://visualstudio.microsoft.com/downloads/) and select Community version
   * install check C++ and Python (requirers 3.63GB disk space)
-* Install CMake
-* Install Python
+* Install CMake [link](https://cmake.org/download/) (add CMake to PATH for all users)
+* Install Python 3.6-3.8 (https://www.python.org/downloads/windows/)
+  * make sure you click the option to add the application to your PATH environment variable.
+* Restart the computer
+* Set Environment variables (only required when you changed installation path)
