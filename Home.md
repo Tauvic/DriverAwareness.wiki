@@ -30,5 +30,6 @@ Secret strategy:
   * Will last for several years
 
 Examples:
+* https://github.com/yinguobing/facial-landmark-dataset
 * https://github.com/shashwat623/Computer-Pointer-Controller-With-Face-Authentication
 * https://github.com/nullbyte91/Driver-Monitoring-System-Gaze_Detection
