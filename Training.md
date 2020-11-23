@@ -1,0 +1,1 @@
+https://github.com/openvinotoolkit/training_extensions
