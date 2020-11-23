@@ -8,7 +8,7 @@ System
 * Memory: 16GB
 * Disk: 237GB / 172GB Free
 
-Steps: Started 23-11-2020 10:04
+Steps: Takes about an hour
 * Install the Intel® Distribution of OpenVINO™ toolkit core components
   * Choose:
     * Operating system: Windows
