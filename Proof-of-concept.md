@@ -11,6 +11,7 @@ System: Laptop, Webcam
  * Able to locate face with 30 fps
  * Can handle head turn left/right x degrees
  * Can handle head up/down x degrees
+ * Occlusion (face partially hiden by hands)
 * Detect
   * Look forward
   * Look left/right/rear mirror
