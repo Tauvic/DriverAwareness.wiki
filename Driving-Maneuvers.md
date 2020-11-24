@@ -36,7 +36,7 @@ We will analyse the "Left turn" maneuver.
 <img align="right" width="400px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
 Each step and how we can detect it:
-* Check rear mirror (visual). Checking the rear mirror is highly visual activity and can be verified using a camera
+* Check rear mirror (visual). Checking the rear mirror by the driver is a highly visual activity and can be verified with a camera
 * Use direction indicator lights (audible). The indicator is activated by hand. It generates a clicking sound. This sound can be picked up by a microphone. A direct signal from the vehicle would be better but its very hard to find such an interface (OBD2).
 * Slow down (acceleration). Slowing down is a physical event that can be measured with a acceleration or speed sensor. An acceleration sensor is more sensitive from small acceleration changes and therefore used more often.
 * Come to a full stop (velocity). A full stop can be detected with an acceleration sensor when acceleration decreases and finally equals (almost) zero. But its not unusual to use a GPS based velocity sensor.
@@ -56,3 +56,5 @@ Note that all these sensors are electronic devices and most of them are of extre
 |Acceleration|G Force|Cheap sensor, requires some post processing to remove noise|
 |Orientation|Compass sensor, Gyroscope|Relative cheap sensor, usually combined in a 6DOF sensor. Requires some post processing (kalman) to remove noise|
 |Time|Clock|We should be able to measure time in order to put events in the proper sequence and measure duration|
+
+# How to evaluate maneuvers (scoring)
