@@ -1,9 +1,9 @@
 Contents:
-* Driving maneuvers
+* List of driving maneuvers
 * How to monitor maneuver
 * How to evaluate maneuvers (scoring)
 
-# Driving maneuvers
+# List of driving maneuvers
 
 Driving is a sequence of basic driving maneuvers
 * Cruising
