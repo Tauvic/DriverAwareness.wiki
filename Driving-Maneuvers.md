@@ -48,5 +48,7 @@ Each step and how we can detect it:
 |  Type  | Sensor | Description |
 |--------|--------|-------------|
 |Visual|Camera|Monitor the driver checking the mirror, requirers advanced software|
-|Audio|Microphone|Detection of indicator lights, people talking and use of entertainment|
+|Audio|Microphone|Detection of indicator lights, people talking and use of entertainment. Micropone is cheap but requirers advanced software|
 |Velocity|OBD2, GPS|Connection to OBD2 is a physical connector, GPS has privacy issues|
+|Acceleration|G Force|Cheap sensor, requires some post processing to remove noise|
+|Orientation|Compass sensor, Gyroscope|Relative cheap sensor, usually combined in a 6DOF sensor. Requires some post processing (kalman)to remove noise|
