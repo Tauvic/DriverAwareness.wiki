@@ -1,7 +1,6 @@
 Contents:
 * List of driving maneuvers
 * How to monitor maneuver
-* How to evaluate maneuvers (scoring)
 
 # List of driving maneuvers
 
@@ -57,8 +56,3 @@ Note that all these sensors are electronic devices and most of them are of extre
 |Orientation|Compass sensor, Gyroscope|Relative cheap sensor, usually combined in a 6DOF sensor. Requires some post processing (kalman) to remove noise|
 |Time|Clock|We should be able to measure time in order to put events in the proper sequence and measure duration|
 
-# How to evaluate maneuvers (scoring)
-
-The driver is continuously performing activities. A driver monitoring system should evaluate
-First the system has to determine which maneuver is performed. Then for each maneuver evaluate a check list of activities or results.
-Some items can be checked of as done or failed, some are range related (speed between 0 to 30km/h).
