@@ -46,6 +46,7 @@ Each step and how we can detect it:
 * Turn left (orientation). The left turn can be detected with an acceleration sensor but also with a compass sensor.
 
 |  Type  | Sensor | Description |
-|--------|-------------|
-|Visual|Camera|
-|Velocity|OBD2, GPS|
+|--------|--------|-------------|
+|Visual|Camera|Monitor the driver checking the mirror, requirers advanced software|
+|Audio|Microphone|Detection of indicator lights, people talking and use of entertainment|
+|Velocity|OBD2, GPS|Connection to OBD2 is a physical connector, GPS has privacy issues|
