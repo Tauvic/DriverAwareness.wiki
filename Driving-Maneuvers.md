@@ -37,7 +37,7 @@ We will analyse the "Left turn" maneuver.
 
 Each step and how we can detect it:
 * Check rear mirror (visual). Checking the rear mirror is highly visual activity and can be verified using a camera
-* Use direction indicator lights (audible). The indicator is activated by hand. It generates a clicking sound. This sound can be picked up by a microphone. A direct signal from the vehicle would be better but its very hard to find such an interface.
+* Use direction indicator lights (audible). The indicator is activated by hand. It generates a clicking sound. This sound can be picked up by a microphone. A direct signal from the vehicle would be better but its very hard to find such an interface (OBD2).
 * Slow down (acceleration). Slowing down is a physical event that can be measured with a acceleration or speed sensor. An acceleration sensor is more sensitive from small acceleration changes and therefore used more often.
 * Come to a full stop (velocity). A full stop can be detected with an acceleration sensor when acceleration decreases and finally equals (almost) zero. But its not unusual to use a GPS based velocity sensor.
 * Watch out for other traffic (visual)
@@ -45,3 +45,7 @@ Each step and how we can detect it:
 * Check side and mirrors (visual)
 * Turn left (orientation). The left turn can be detected with an acceleration sensor but also with a compass sensor.
 
+|  Type  | Sensor | Description |
+|--------|-------------|
+|Visual|Camera|
+|Velocity|OBD2, GPS|
