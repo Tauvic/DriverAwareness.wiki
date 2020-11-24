@@ -28,12 +28,12 @@ Some aspects and criteria:
 
 We will analyse the "Left turn" maneuver.
 
-<img align="right" width="600px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
+<img align="right" width="400px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
 Each step and how we can detect it:
 * Check rear mirror (visual). Checking the rear mirror is highly visual activity and can be verified by using a camera
-* Use direction indicator lights (audible)
-* Slow down (acceleration)
+* Use direction indicator lights (audible). The indicator is activated by hand. It generates a klicking sound. This sound can be pciked up by a microphone. A direct signal from the vehicle would be better but its very hard to find such an interface.
+* Slow down (acceleration). Slowing down is a physical event that can be measured with a acceleration or speed sensor. An accleration sensor is more sensitive from small acceleration changes and therefore used more often.
 * Come to a full stop (velocity)
 * Watch out for other traffic (visual)
 * When traffic allows (visual)
