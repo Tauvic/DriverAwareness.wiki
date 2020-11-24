@@ -14,8 +14,9 @@ A driver monitoring system should be able to detect these maneuvers and observe 
 
 Some aspects and criteria:
 * People
-  * Safe driving
-  * Passenger friendly
+  * Safe driving (alert, defensive)
+  * Driver mental/physical state (alert,sleepy,angry)
+  * Passenger friendly (enjoy the ride, worried, driving sickness)
 * Economy
    * Fuel efficient
    * Vehicle maintenance
@@ -25,7 +26,7 @@ Some aspects and criteria:
 
 ## Making a proper left turn
 
-<img align="right" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
+<img align="right" width="600px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
 * Check rear mirror
 * Use direction indicator lights
