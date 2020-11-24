@@ -49,7 +49,7 @@ Note that all these sensors are electronic devices and most of them are of extre
 
 |  Measure  | Sensor | Description |
 |--------|--------|-------------|
-|Visual|Camera|Monitor the driver checking the mirror, requirers advanced software|
+|Visual|Camera|Monitor the driver checking the mirror, requirers advanced image recognition software|
 |Audio|Microphone|Detection of indicator lights, people talking and use of entertainment. A microphone is cheap but requirers advanced software|
 |Velocity|OBD2, GPS|Connection to OBD2 is a physical connector, GPS has privacy issues|
 |Acceleration|G Force|Cheap sensor, requires some post processing to remove noise|
