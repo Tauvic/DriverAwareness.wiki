@@ -28,11 +28,11 @@ Some aspects and criteria:
 
 <img align="right" width="600px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
-* Check rear mirror
-* Use direction indicator lights
-* Slow down
-* Come to a full stop
-* Watch out for other traffic
-* When traffic allows
-* Check side and mirrors
-* Turn left
+* Check rear mirror (visual)
+* Use direction indicator lights (audible)
+* Slow down (acceleration)
+* Come to a full stop (velocity)
+* Watch out for other traffic (visual)
+* When traffic allows (visual)
+* Check side and mirrors (visual)
+* Turn left (orientation)
