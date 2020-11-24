@@ -45,10 +45,11 @@ Each step and how we can detect it:
 * Check side and mirrors (visual)
 * Turn left (orientation). The left turn can be detected with an acceleration sensor but also with a compass sensor.
 
-|  Type  | Sensor | Description |
+|  Measure  | Sensor | Description |
 |--------|--------|-------------|
 |Visual|Camera|Monitor the driver checking the mirror, requirers advanced software|
-|Audio|Microphone|Detection of indicator lights, people talking and use of entertainment. Micropone is cheap but requirers advanced software|
+|Audio|Microphone|Detection of indicator lights, people talking and use of entertainment. A microphone is cheap but requirers advanced software|
 |Velocity|OBD2, GPS|Connection to OBD2 is a physical connector, GPS has privacy issues|
 |Acceleration|G Force|Cheap sensor, requires some post processing to remove noise|
-|Orientation|Compass sensor, Gyroscope|Relative cheap sensor, usually combined in a 6DOF sensor. Requires some post processing (kalman)to remove noise|
+|Orientation|Compass sensor, Gyroscope|Relative cheap sensor, usually combined in a 6DOF sensor. Requires some post processing (kalman) to remove noise|
+|Time|Clock|We should be able to measure time in order to put events in the proper sequence and measure duration|
