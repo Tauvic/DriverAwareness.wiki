@@ -45,6 +45,9 @@ Each step and how we can detect it:
 * Check side and mirrors (visual)
 * Turn left (orientation). The left turn can be detected with an acceleration sensor but also with a compass sensor.
 
+We can do this analysis for all major driving maneuvers and create a list of things to measure and the sensors that we need. 
+Note that all these sensors are electronic devices and most of them are of extreme small size except for the camera.
+
 |  Measure  | Sensor | Description |
 |--------|--------|-------------|
 |Visual|Camera|Monitor the driver checking the mirror, requirers advanced software|
