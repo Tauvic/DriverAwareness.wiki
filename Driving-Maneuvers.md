@@ -1,18 +1,26 @@
 
 Driving is a sequence of basic driving maneuvers
-* Stopped
-* Parking
 * Cruising
 * Break (normal)
 * Emergency break
 * Left / right turn
 * U-turn
+* Reverse
+* Parking
+* Stopped
 
-A driver monitoring system should be able to detect these maneuvers and observe if they are performed well
-* Safe driving
-* Economic driving
-* Fuel efficient
-* Vehicle maintenance
+These basic maneuvers will be learned in a Driving School and can be combined to form more complex moves.
+A driver monitoring system should be able to detect these maneuvers and observe if they are performed well.
+
+Some aspects and criteria:
+* People
+  * Safe driving
+  * Passenger friendly
+* Economy
+   * Fuel efficient
+   * Vehicle maintenance
+   * Eco Driving
+* Legal
 
 
 ## Making a proper left turn
