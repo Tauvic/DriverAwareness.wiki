@@ -4,7 +4,7 @@ Contents
 * Analysis
   * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Drowsiness|Drowsiness]]
-  * [[Johns Drowsiness Scale|Johns Drowsiness Scale]]
+  * [[Scoring|Scoring]]
 * [[Software stack|Software stack]]
   * [[OpenVINO|OpenVINO]]
 * [[Design|Design]]
