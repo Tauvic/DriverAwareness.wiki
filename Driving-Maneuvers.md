@@ -24,11 +24,14 @@ Some aspects and criteria:
 * Legal
 
 
-## Making a proper left turn
+## How to monitor a maneuver
+
+We will analyse the "Left turn" maneuver.
 
 <img align="right" width="600px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
-* Check rear mirror (visual)
+Each step and how we can detect it:
+* Check rear mirror (visual). Checking the rear mirror is highly visual activity and can be verified by using a camera
 * Use direction indicator lights (audible)
 * Slow down (acceleration)
 * Come to a full stop (velocity)
@@ -36,3 +39,4 @@ Some aspects and criteria:
 * When traffic allows (visual)
 * Check side and mirrors (visual)
 * Turn left (orientation)
+
