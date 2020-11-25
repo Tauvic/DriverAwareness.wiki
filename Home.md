@@ -10,6 +10,7 @@ Table of contents:
 * Analysis
   * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Drowsiness|Drowsiness]]
+  * [[Distractions|Distractions]]
   * [[Scoring|Scoring]]
 * Requirements
   * [[Functional requirements|Functional requirements]]
