@@ -4,6 +4,7 @@ Contents
 * Analysis
   * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Drowsiness|Drowsiness]]
+  * [[Distractions|Distractions]]
   * [[Scoring|Scoring]]
 * [[Software stack|Software stack]]
   * [[OpenVINO|OpenVINO]]
