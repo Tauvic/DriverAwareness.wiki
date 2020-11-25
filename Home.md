@@ -1,7 +1,6 @@
+<a href="https://www.youtube.com/watch?v=vAxRe8uPS3s"><img align="right" title="click to start video" src="https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg"/><a>
+
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. 
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg)](https://www.youtube.com/watch?v=vAxRe8uPS3s)
-
 
 **The objective is to convince organisations and companies to develop an affordable personal driving coach to make driving safer. Therefore I open sourced this plan and its code and hope others including companies and organisations will step in and adopt it.**
 
@@ -39,3 +38,5 @@ Examples:
 * https://github.com/yinguobing/facial-landmark-dataset
 * https://github.com/shashwat623/Computer-Pointer-Controller-With-Face-Authentication
 * https://github.com/nullbyte91/Driver-Monitoring-System-Gaze_Detection
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg)](https://www.youtube.com/watch?v=vAxRe8uPS3s)
