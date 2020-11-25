@@ -19,6 +19,7 @@ Table of contents:
   * [[Non functional requirements|Non functional requirements]]
   * [[Security|Security]]
 * [[Software stack|Software stack]]
+* [[Hardware|Hardware]]
 * [[Design|Design]]
 * [[Training|Training]]
 * [[Proof of concept|Proof of concept]]
