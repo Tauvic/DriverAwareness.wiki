@@ -6,7 +6,9 @@ Contents:
 
 Driving is a sequence of basic driving maneuvers
 * Cruising
-* Left / right / U-turn
+* Over taking
+* Left / right / U-turn / Roundabout
+* Accelerate / Decelerate (not to full stop)
 * Break (normal)
 * Emergency break
 * Reverse
