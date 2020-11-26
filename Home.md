@@ -42,4 +42,3 @@ Examples:
 * https://github.com/shashwat623/Computer-Pointer-Controller-With-Face-Authentication
 * https://github.com/nullbyte91/Driver-Monitoring-System-Gaze_Detection
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg)](https://www.youtube.com/watch?v=vAxRe8uPS3s)
