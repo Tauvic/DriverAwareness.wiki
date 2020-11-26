@@ -17,15 +17,16 @@ Inspirational video of some guys who developed their first proof of concept [vid
 **``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
 Table of contents:
-* Analysis
+* Problem analysis
   * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Drowsiness|Drowsiness]]
   * [[Distractions|Distractions]]
-  * [[Scoring|Scoring]]
+  * [[Evaluation and Scoring|Scoring]]
 * Requirements
   * [[Functional requirements|Functional requirements]]
   * [[Non functional requirements|Non functional requirements]]
-  * [[Security|Security]]
+  * [[Security and privacy|Security]]
+  * [[Legal issues|Legal]]
 * Development environment
   * [[Software stack|Software stack]]
   * [[Hardware|Hardware]]
