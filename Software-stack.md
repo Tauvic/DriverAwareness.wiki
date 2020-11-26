@@ -3,6 +3,7 @@
 
 Nvidia
 Deep Stream
+https://news.developer.nvidia.com/
 
 
 Google
