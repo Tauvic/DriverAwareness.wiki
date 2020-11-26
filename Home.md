@@ -10,11 +10,11 @@ The driver coach system will check for 3D aspects:
 
 **The objective is to make driving safer by developing an affordable personal driving coach. Therefore I open sourced this plan and its code and hope others including companies and organisations will step in and adopt it.**
 
-**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
-
 On this page you will find lots of information brought together from various sources that will help you to understand the problem and whats required to develop a working solution. I have started to work on this project in november, intend to make a proof of concept device that i can demonstrate and at the same time make contact with several organisations to get them interested in adopting this project.
 
 Inspirational video of some guys who developed their first proof of concept [video](https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated. [source](https://news.developer.nvidia.com/jetson-project-of-the-month-drowsiness-blindspot-emotion-monitor/?ncid=so-link-91582#cid=em02_so-link_en-us)
+
+**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
 Table of contents:
 * Analysis
