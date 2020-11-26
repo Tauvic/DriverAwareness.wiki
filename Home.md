@@ -18,15 +18,15 @@ Table of contents:
   * [[Functional requirements|Functional requirements]]
   * [[Non functional requirements|Non functional requirements]]
   * [[Security|Security]]
-* Development tooling
+* Development environment
   * [[Software stack|Software stack]]
   * [[Hardware|Hardware]]
   * [[Development tools|Development tools]]
+  * [[Deployment|Deployment]]
+  * [[Test|Test]]
 * [[Design|Design]]
 * [[Model Training|Training]]
 * [[Proof of concept|Proof of concept]]
-* [[Deployment|Deployment]]
-* [[Test|Test]]
 
 Secret strategy:
 * Learning by doing
