@@ -14,7 +14,7 @@ The driver coach system will check for 3D aspects:
 
 On this page you will find lots of information brought together from various sources that will help you to understand the problem and whats required to develop a working solution.
 
-Inspirational [Video] of some guys who developed their first proof of concept (https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated.
+Inspirational video of some guys who developed their first proof of concept [video](https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated. [source](https://news.developer.nvidia.com/jetson-project-of-the-month-drowsiness-blindspot-emotion-monitor/?ncid=so-link-91582#cid=em02_so-link_en-us)
 
 Table of contents:
 * Analysis
