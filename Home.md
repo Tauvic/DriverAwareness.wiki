@@ -2,7 +2,7 @@
 
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. 
 
-**The objective is to convince organisations and companies to develop an affordable personal driving coach to make driving safer. Therefore I open sourced this plan and its code and hope others including companies and organisations will step in and adopt it.**
+**The objective is to make driving safer by developing an affordable personal driving coach. Therefore I open sourced this plan and its code and hope others including companies and organisations will step in and adopt it.**
 
 **``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
