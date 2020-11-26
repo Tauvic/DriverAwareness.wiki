@@ -12,7 +12,9 @@ The driver coach system will check for 3D aspects:
 
 **``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
-Inspirational [Video](https://youtu.be/rNhcBHKiGik) do not take this very serious!!
+On this page you will find lots of information brought together from various sources that will help you to understand the problem and whats required to develop a working solution.
+
+Inspirational [Video] of some guys who developed their first proof of concept (https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated.
 
 Table of contents:
 * Analysis
