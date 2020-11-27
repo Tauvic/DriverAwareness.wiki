@@ -4,9 +4,9 @@ Of all car accidents 94 percent are caused by driver error and 57 percent by dis
 
 
 The driver coach system will check for 3D aspects:
-* Distractions (eating, drinking, phone usage)
-* Drowsiness (tired driver warning)
-* Driving maneuvers (situational awareness, mirror checking)
+* [[Distractions|Distractions]] (eating, drinking, phone usage)
+* [[Drowsiness|Drowsiness]] (tired driver warning)
+* [[Driving Maneuvers|Driving Maneuvers]] (situational awareness, mirror checking)
 
 **The objective is to make driving safer by developing an affordable personal driving coach. Therefore I open sourced this plan and its code and hope others including companies and organisations will step in and adopt it.**
 
@@ -20,9 +20,9 @@ Table of contents:
 <a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
 
 * Problem analysis
-  * [[Driving Maneuvers|Driving Maneuvers]]
-  * [[Drowsiness|Drowsiness]]
   * [[Distractions|Distractions]]
+  * [[Drowsiness|Drowsiness]]
+  * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Evaluation and Scoring|Scoring]]
 * Requirements
   * [[Functional requirements|Functional requirements]]
