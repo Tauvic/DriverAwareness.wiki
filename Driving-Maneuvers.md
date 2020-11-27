@@ -34,7 +34,9 @@ Some aspects and criteria:
 
 # How to describe and monitor a maneuver
 
-We will analyse the "Left turn" maneuver.
+We will attempt to analyse the "Left turn" maneuver.
+
+**Note: this is just a very crude beginning, we should have a much better description. Probably in table format and pay more attention to ordering, timing, event description, metrics such as speed, acceleration.**
 
 <img align="right" width="400px" src="https://www.wikihow.com/images/thumb/0/06/Make-a-Left-Turn-Step-8-Version-3.jpg/aid4597059-v4-728px-Make-a-Left-Turn-Step-8-Version-3.jpg"/>
 
