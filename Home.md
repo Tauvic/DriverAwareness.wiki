@@ -15,6 +15,7 @@ On this page you will find lots of information brought together from various sou
 Inspirational video of some guys who developed their first proof of concept [video](https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated. [source](https://news.developer.nvidia.com/jetson-project-of-the-month-drowsiness-blindspot-emotion-monitor/?ncid=so-link-91582#cid=em02_so-link_en-us)
 
 **``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
+<a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
 
 Table of contents:
 * Problem analysis
