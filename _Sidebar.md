@@ -6,6 +6,7 @@ Contents
   * [[Drowsiness|Drowsiness]]
   * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Scoring|Scoring]]
+* [[Data collection|Data collection]]
 * [[Software stack|Software stack]]
   * [[OpenVINO|OpenVINO]]
 * [[Design|Design]]
