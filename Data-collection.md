@@ -4,8 +4,13 @@ What do we need
 * video of driver (head, face, eyes, hands)
 * video from driver perspective facing the road
 * sensor data (GPS location, speed, acceleration)
-* all data synchronized
 * some tool to explore and view the collected data and processed results
+
+Data quality and diversity (be aware of bias)
+* Driving situations
+* Light and weather conditions
+* Driver types (sex, ethnicity, facial hair, clothing)
+* all data needs to be time synchronized
 
 # Collecting data
 
