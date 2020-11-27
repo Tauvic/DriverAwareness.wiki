@@ -8,8 +8,13 @@ There are so many thing people can do to get distracted will we ever be able to 
 So maybe we can also just detect if the driver has his hands on the wheel.
 
 # Pose detection
-<img align="right" src="https://miro.medium.com/max/625/1*BKZqEPtvM-6xwarhABZQnA.gif 500w"/>
+<img align="right" src="https://www.tensorflow.org/images/lite/models/pose_estimation.gif"/>
+Pose estimation refers to computer vision techniques that detect human figures in images and videos, so that one could determine, for example, where someone’s elbow shows up in an image. It is important to be aware of the fact that pose estimation merely estimates where key body joints are and does not recognize who is in an image or video.
 
+
+The PoseNet model takes a processed camera image as the input and outputs information about keypoints. The keypoints detected are indexed by a part ID, with a confidence score between 0.0 and 1.0. The confidence score indicates the probability that a keypoint exists in that position.
+
+We could use body pose estimation to figure out if the hands are on the steering wheel.
 
 # StateFarm Distracted Driver dataset 
 
