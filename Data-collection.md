@@ -1,6 +1,6 @@
 In order to develop and test the system we need some data to work on
 
-What do we need
+What do we need:
 * video of driver (head, face, eyes, hands)
 * video from driver perspective facing the road
 * sensor data (GPS location, speed, acceleration)
@@ -14,7 +14,15 @@ Data quality and diversity (be aware of bias)
 
 # Collecting data
 
-Collect you own data. We could start to use a commercially available dashcam set that includes two camera's GPS and acceleration sensor.
+Collect you own data: 
+* use an Android phone with TrackAddict and OBD2 to collect video and acceleration data
+  * low cost
+  * unreliable and drains battery fast
+  * cannot catch driver face
+* use a commercially available dashcam set that includes two camera's, GPS and acceleration sensor.
+  * cost 150- 250 euro
+  * reliable
+  * gets all data
 
 # Driving data datasets
 
