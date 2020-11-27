@@ -1,5 +1,10 @@
 
-Should we monitor for distractions or for hands on the wheel
+We can define distractions as anything that does not support safe driving and in fact even makes it worse.
+
+**Question: Should we monitor for specific distractions or just for hands on the wheel?**
+
+There are so many thing people can do to get distracted will we ever be able to identify them all?
+
 
 # StateFarm Distracted Driver dataset 
 
