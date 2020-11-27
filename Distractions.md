@@ -8,7 +8,7 @@ There are so many thing people can do to get distracted will we ever be able to 
 So maybe we can also just detect if the driver has his hands on the wheel.
 
 # Pose detection
-<img align="right" src="https://miro.medium.com/max/625/1*BKZqEPtvM-6xwarhABZQnA.gif"/>
+<img align="right" src="https://miro.medium.com/max/625/1*BKZqEPtvM-6xwarhABZQnA.gif 500w"/>
 
 
 # StateFarm Distracted Driver dataset 
