@@ -1,8 +1,8 @@
 In order to develop and test the system we need some data to work on
 
 What do we need:
-* video of driver (head, face, eyes, hands)
-* video from driver perspective facing the road
+* driver video  (audio, head, face, eyes, hands)
+* road video from driver perspective
 * sensor data (GPS location, speed, acceleration)
 * some tool to explore and view the collected data and processed results
 
