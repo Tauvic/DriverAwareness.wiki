@@ -1,8 +1,10 @@
 Contents:
 * List of driving maneuvers
-* How to monitor maneuver
+* How to describe and monitor maneuver
 
 # List of driving maneuvers
+
+<a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
 
 Driving is a sequence of basic driving maneuvers
 * Cruising
@@ -30,7 +32,7 @@ Some aspects and criteria:
 * Legal
 
 
-# How to monitor a maneuver
+# How to describe and monitor a maneuver
 
 We will analyse the "Left turn" maneuver.
 
