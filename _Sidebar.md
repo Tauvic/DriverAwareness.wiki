@@ -2,9 +2,9 @@ Contents
 
 * [[Home|Home]]
 * Analysis
-  * [[Driving Maneuvers|Driving Maneuvers]]
-  * [[Drowsiness|Drowsiness]]
   * [[Distractions|Distractions]]
+  * [[Drowsiness|Drowsiness]]
+  * [[Driving Maneuvers|Driving Maneuvers]]
   * [[Scoring|Scoring]]
 * [[Software stack|Software stack]]
   * [[OpenVINO|OpenVINO]]
