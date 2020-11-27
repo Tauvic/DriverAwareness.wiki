@@ -13,6 +13,7 @@ Data quality and diversity (be aware of bias)
 * all data needs to be time synchronized
 
 # Collecting data
+<a href="https://www.youtube.com/watch?v=llC7EdoAErw"><img align="right" width="350" title="click to start video" src="https://img.youtube.com/vi/llC7EdoAErw/0.jpg"/><a>
 
 Collect you own data: 
 * use an Android phone with TrackAddict and OBD2 to collect video and acceleration data
