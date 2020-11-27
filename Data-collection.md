@@ -9,6 +9,13 @@ What do we need
 
 # Collecting data
 
-We could start to use a commercially available dashcam set that includes two camera's GPS and acceleration sensor.
+Collect you own data. We could start to use a commercially available dashcam set that includes two camera's GPS and acceleration sensor.
 
 # Driving data datasets
+
+Use existing data.
+
+TODO: Internet research find datasets assess their contents, quality and usage agreements
+
+* http://www.robesafe.com/personal/jnuevo/Datasets.html
+* [The Warwick-JLR Driver Monitoring Dataset](https://www.dcs.warwick.ac.uk/dmd/)
