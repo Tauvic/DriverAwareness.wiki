@@ -14,7 +14,7 @@ Pose estimation refers to computer vision techniques that detect human figures i
 
 The PoseNet model takes a processed camera image as the input and outputs information about keypoints. The keypoints detected are indexed by a part ID, with a confidence score between 0.0 and 1.0. The confidence score indicates the probability that a keypoint exists in that position.
 
-We could use body pose estimation to figure out if the hands are on the steering wheel.
+We could use body pose estimation to figure out if the drivers body is in a active driving position with hands positioned on the steering wheel.
 
 # StateFarm Distracted Driver dataset 
 
@@ -22,6 +22,7 @@ Four years ago StateFarm insurance setup a $65000 dollar competition on [Kaggle]
 
 `We've all been there: a light turns green and the car in front of you doesn't budge. Or, a previously unremarkable vehicle suddenly slows and starts swerving from side-to-side. When you pass the offending driver, what do you expect to see? You certainly aren't surprised when you spot a driver who is texting, seemingly enraptured by social media, or in a lively hand-held conversation on their phone. According to the CDC motor vehicle safety division, one in five car accidents is caused by a distracted driver. Sadly, this translates to 425,000 people injured and 3,000 people killed by distracted driving every year. State Farm hopes to improve these alarming statistics, and better insure their customers, by testing whether dashboard cameras can automatically detect drivers engaging in distracted behaviors. Given a dataset of 2D dashboard camera images, State Farm is challenging Kagglers to classify each driver's behavior. Are they driving attentively, wearing their seatbelt, or taking a selfie with their friends in the backseat?`
 
+![classes](https://github.com/Tauvic/DriverAwareness/raw/master/doc/drivers_statefarm.png)
 The 10 classes to predict are:
 
 * c0: safe driving
