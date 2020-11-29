@@ -18,12 +18,13 @@ Data quality and diversity (be aware of bias)
 Collect you own data: 
 * use an Android phone with TrackAddict and OBD2 to collect video and acceleration data
   * low cost
-  * unreliable and drains battery fast
+  * sometimes unreliable and drains battery fast
   * cannot catch driver face
 * use a commercially available dashcam set that includes two camera's, GPS and acceleration sensor.
   * cost 150- 250 euro
   * reliable
   * gets all data
+
 
 # Driving data datasets
 
