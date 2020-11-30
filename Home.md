@@ -56,3 +56,6 @@ Examples:
 * https://github.com/nullbyte91/Driver-Monitoring-System-Gaze_Detection
 * https://github.com/incluit/OpenVino-Driver-Behaviour
 
+
+[EU Road Safety](https://ec.europa.eu/transport/road_safety/excellence-road-safety-awards-meet-years-winners_en)
+
