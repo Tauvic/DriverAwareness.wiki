@@ -1,7 +1,22 @@
+# Data collection
 
+Smartphone Motorola Moto G6
+Sensors Data Collector App (Fast)
+* BMI160 Accelerometer
+* AK09918 Magnetometer
+* BMI160 Gyroscope
+* Rotation vector
+
+TrackAddict Video
+
+Laptop with Webcam
+
+
+# POC
 Limitations:
 * No vehicle sensors because we don't have OBD2 connectivity now
 * Simulate car driving status 
+
 
 Release 1:
 
