@@ -19,4 +19,5 @@ An example can be found in rhe UAH DriveSafe App :http://www.robesafe.uah.es/per
 
 Links:
 * [Guiding Framework for Driver Assessment Using Driving Simulators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5572267/)
+* [FITNESS TO DRIVE](https://cs-driving-simulator.com/fitness-to-drive/)
 * [ASSESSMENT IN DRIVING SIMULATORS: WHERE WE ARE AND WHERE WE GO ]file:///C:/Users/p288433/Downloads/Assessment_in_driving_simulators_Where_we_are_and_.pdf
