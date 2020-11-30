@@ -23,7 +23,7 @@ Table of contents:
   * [[Distractions|Distractions]]
   * [[Drowsiness|Drowsiness]]
   * [[Driving Maneuvers|Driving Maneuvers]]
-  * [[Evaluation and Scoring|Scoring]]
+  * [[Evaluation and Scoring|Evaluation and Scoring]]
 * Requirements
   * [[Functional requirements|Functional requirements]]
   * [[Non functional requirements|Non functional requirements]]
