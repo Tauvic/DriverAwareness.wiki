@@ -1,5 +1,7 @@
 <a href="https://www.youtube.com/watch?v=vAxRe8uPS3s"><img align="right" title="click to start video" src="https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg"/><a>
 
+**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
+
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. 
 
 
@@ -13,8 +15,6 @@ The driver coach system will check for 3D aspects:
 On this page you will find lots of information brought together from various sources that will help you to understand the problem and whats required to develop a working solution. I have started to work on this project in november, intend to make a proof of concept device that i can demonstrate and at the same time make contact with several organisations to get them interested in adopting this project.
 
 Inspirational video of some guys who developed their first proof of concept [video](https://youtu.be/rNhcBHKiGik) do not take this very serious!! But use it as an example to learn that it does not have to be very complicated. [source](https://news.developer.nvidia.com/jetson-project-of-the-month-drowsiness-blindspot-emotion-monitor/?ncid=so-link-91582#cid=em02_so-link_en-us)
-
-**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
 
 Table of contents:
 <a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
