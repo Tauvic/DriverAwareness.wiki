@@ -1,6 +1,6 @@
 <a href="https://www.youtube.com/watch?v=vAxRe8uPS3s"><img align="right" title="click to start video" src="https://img.youtube.com/vi/vAxRe8uPS3s/0.jpg"/><a>
 
-**``Note: Work on this plan started in november 2020 and is still incomplete and under construction``**
+**``Note: Work on this project started in november 2020 and is incomplete and under construction``**
 
 Of all car accidents 94 percent are caused by driver error and 57 percent by distracted driving. A system that helps the driver to focus its attention on driving can reduce injuries and damages. 
 
