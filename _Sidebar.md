@@ -1,7 +1,7 @@
 Contents
 
 * [[Home|Home]]
-* Analysis
+* Problem analysis
   * [[Distractions|Distractions]]
   * [[Drowsiness|Drowsiness]]
   * [[Driving Maneuvers|Driving Maneuvers]]
