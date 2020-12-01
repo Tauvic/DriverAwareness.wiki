@@ -27,8 +27,7 @@ Table of contents:
 * Requirements
   * [[Functional requirements|Functional requirements]]
   * [[Non functional requirements|Non functional requirements]]
-  * [[Security and privacy|Security]]
-  * [[Legal issues|Legal]]
+  * [[Security, Privacy and Legal|Security, Privacy and Legal]]
 * [[Data collection|Data collection]]
 * Development environment
   * [[Software stack|Software stack]]
