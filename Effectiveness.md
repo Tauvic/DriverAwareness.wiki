@@ -13,6 +13,11 @@ Dutch society is facing a number of major challenges, including in the areas of 
 
 Read more (in Dutch) about all projects: TU Delft goed vertegenwoordigd binnen NWO-programma 'Transities en gedrag' (TU Delft well represented in NWO’s ‘Transitions and Behaviour’ programme
 
+
+Related work:
+* [drivEr trainIng anD assEssmenT: a dIgital approaCh (EIDETIC)](https://www.nwo.nl/en/projects/kiemk2001015)
+* [Towards Safe Mobility for All: A Data-Driven Approach](https://www.nwo.nl/en/projects/40319243)
+
 Links:
 * [Advancing simulation-based driver training](https://repository.tudelft.nl/islandora/object/uuid:d5f04e70-37aa-4a53-8e8d-af17cc402d1e/datastream/OBJ/download)
 * [Advancing simulation-based driver training: lessons learned and future perspectives](https://www.researchgate.net/publication/221270871_Advancing_simulation-based_driver_training_lessons_learned_and_future_perspectives)
