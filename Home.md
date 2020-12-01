@@ -19,6 +19,9 @@ Inspirational video of some guys who developed their first proof of concept [vid
 Table of contents:
 <a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
 
+* Problem description
+  * Statistics 
+  * [[Effectiveness of proposed solution|Effectiveness]]
 * Problem analysis
   * [[Distractions|Distractions]]
   * [[Drowsiness|Drowsiness]]
