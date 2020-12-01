@@ -2,6 +2,8 @@ Contents:
 * List of driving maneuvers
 * How to describe and monitor maneuver
 
+Hoofdstuk 3.5 Inhalen / zijdelings verplaatsen http://www.mijnrijschool.com/de-rijprocedure/hoofdstuk-3-5-inhalen-zijdelings-verplaatsen
+
 # List of driving maneuvers
 
 <a href="https://www.youtube.com/watch?v=0RiLErSM5sk"><img align="right" title="click to start video" src="https://img.youtube.com/vi/0RiLErSM5sk/0.jpg"/><a>
