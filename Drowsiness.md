@@ -21,4 +21,5 @@ Face recognition variations:
 
 
 Links:
+* [ADAS documentation](https://atleducation.org/faculty/resources/adas-advanced-driver-assistance-system/)
 * Product [Driver Fatigue Monitor MR688](http://www.care-drive.com/product/driver-fatigue-monitor-mr688/)
