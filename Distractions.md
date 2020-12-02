@@ -3,9 +3,14 @@ We can define distractions as anything that does not support safe driving and in
 
 **Question: Should we monitor for specific distractions or just for hands on the wheel?**
 
-There are so many thing people can do to get distracted will we ever be able to identify them all?
+Three approaches:
+* Classification
+  * Monitor for a list of known negative situations (eating, drinking phone usage)
+  * Monitor for a list of known positive situations (hands on the wheel)
+* Anomaly approach: monitor driver behaviour as a whole and assume most is positive 
 
-So maybe we can also just detect if the driver has his hands on the wheel.
+There are so many thing people can do to get distracted will we ever be able to identify them all?
+What method provides the best information for feedback and further analysis?
 
 # Pose detection
 <img align="right" src="https://www.tensorflow.org/images/lite/models/pose_estimation.gif"/>
