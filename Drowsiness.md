@@ -7,6 +7,14 @@ http://www.innovatefpga.com/cgi-bin/innovate/teams.pl?Id=AP008
 
 Challenges: wearing glasses and Sun glasses
 
+sensors:
+* Regular camera
+* Low light
+* Near infrared camera
+* Time of flight camera
+* Stereo / depth camera
+
+
 Face recognition variations:
 * Pose
 * Illumination
