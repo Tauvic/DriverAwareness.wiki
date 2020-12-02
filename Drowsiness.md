@@ -5,6 +5,7 @@ http://www.innovatefpga.com/cgi-bin/innovate/teams.pl?Id=AP008
 
   * [[Johns Drowsiness Scale|Johns Drowsiness Scale]]
 
+Challenges: wearing glasses and Sun glasses
 
 Face recognition variations:
 * Pose
@@ -17,3 +18,7 @@ Face recognition variations:
 * Age
 * Eye
 * Appearance
+
+
+Links:
+* Product [Driver Fatigue Monitor MR688](http://www.care-drive.com/product/driver-fatigue-monitor-mr688/)
