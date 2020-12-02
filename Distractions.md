@@ -24,7 +24,7 @@ We could use body pose estimation to figure out if the drivers body is in a acti
 Links:
 * [On-device, Real-time Body Pose Tracking with MediaPipe BlazePose](https://ai.googleblog.com/2020/08/on-device-real-time-body-pose-tracking.html)
 
-# StateFarm Distracted Driver dataset 
+# List of positive/negative situations (StateFarm Distracted Driver dataset)
 
 Four years ago StateFarm insurance setup a $65000 dollar competition on [Kaggle](https://www.kaggle.com/c/state-farm-distracted-driver-detection) for detecting distracted driving.
 
