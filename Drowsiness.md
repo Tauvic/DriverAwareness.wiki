@@ -29,6 +29,7 @@ Face recognition variations:
 
 <a href="https://www.youtube.com/watch?v=N4vxpXGqli8"><img align="right" width="350" title="click to start video" src="https://img.youtube.com/vi/N4vxpXGqli8/3.jpg"/><a>
 Links:
+* [Youtube AutoSense](https://www.youtube.com/channel/UCrQej1Ni0NzbWanV1iHXXHA)
 * [ADAS documentation](https://atleducation.org/faculty/resources/adas-advanced-driver-assistance-system/)
 * Product [Driver Fatigue Monitor MR688](http://www.care-drive.com/product/driver-fatigue-monitor-mr688/)
 * Youtube: [Truckers opinion on Driver Monitoring with camera](https://www.youtube.com/watch?v=1IwcIe3WyW0)
