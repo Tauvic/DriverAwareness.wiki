@@ -1,3 +1,6 @@
+
+<a href="https://www.youtube.com/watch?v=OLj8gH6R_Ik"><img align="right" width="350" title="click to start video" src="https://img.youtube.com/vi/OLj8gH6R_Ik/3.jpg"/><a>
+
 http://www.innovatefpga.com/cgi-bin/innovate/teams.pl?Id=AP008
 
   * [[Johns Drowsiness Scale|Johns Drowsiness Scale]]
