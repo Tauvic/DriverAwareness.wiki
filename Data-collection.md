@@ -20,8 +20,10 @@ Collect you own data:
   * low cost
   * sometimes unreliable and drains battery fast
   * cannot catch driver face
-* use a commercially available dashcam set that includes two camera's, GPS and acceleration sensor.
-  * cost 150- 250 euro
+* use a commercially available dashcam set that includes at least two camera's, GPS and acceleration sensor.
+  * cost 150- 450 euro
+  * front/rear/driver facing
+  * low light / near infrared
   * reliable
   * gets all data
 
