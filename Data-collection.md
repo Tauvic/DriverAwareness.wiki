@@ -27,6 +27,7 @@ Collect you own data:
   * reliable
   * gets all data
 
+**Note: Not all sensors are placed in the vehicle center of mass, how will that influence their measurements**
 
 # Driving data datasets
 
