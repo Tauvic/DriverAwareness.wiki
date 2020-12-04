@@ -31,6 +31,7 @@ Note:
 * Not all sensors are placed in the vehicle center of mass, how will that influence their measurements
 * All sensors have to be calibrated
 * Sensor fusion can help (Kalman, Madgwick or Mahony filter)
+* GPS location is great but adds  privacy issues
 
 # Driving data datasets
 
