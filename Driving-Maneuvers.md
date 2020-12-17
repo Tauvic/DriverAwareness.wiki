@@ -10,7 +10,7 @@ Hoofdstuk 3.5 Inhalen / zijdelings verplaatsen http://www.mijnrijschool.com/de-r
 
 Driving is a sequence of basic driving maneuvers
 * Cruising
-* Over taking
+* Over taking / lane changing
 * Left / right / U-turn / Roundabout
 * Accelerate / Decelerate (not to full stop)
 * Break (normal)
