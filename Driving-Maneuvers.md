@@ -24,8 +24,8 @@ A driver monitoring system should be able to detect these maneuvers and observe 
 
 Some aspects and criteria:
 * People
-  * Safe driving (alert, defensive)
-  * Driver mental/physical state (alert,sleepy,angry)
+  * Safe driving (alert, distracted, defensive, aggressive)
+  * Driver mental/physical state (alert, sleepy, angry)
   * Passenger friendly (enjoy the ride, worried, driving sickness)
 * Economy
    * Fuel efficient
