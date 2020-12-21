@@ -44,7 +44,7 @@ Table of contents:
 
 Secret strategy:
 * Learning by doing
-* Copying others ideas when required
+* Copying others ideas when required [Nokia Driver behaviour analytics](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/20200121/Documents/Murray_Rahn_Presentation.pdf)
 * Finding a solid software stack
   * Quality of software/hardware
   * Well supported / documented
